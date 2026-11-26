@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "From Code to Cure — Medical Discovery Explorer",
+  "short_name": "Code to Cure",
+  "description": "Explore medical history, AI in medicine and drug discovery.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf1e9",
+  "theme_color": "#e8eee5",
+  "icons": [
+    {"src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
