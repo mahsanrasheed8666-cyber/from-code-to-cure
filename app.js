@@ -29,7 +29,7 @@ function renderSlide(index){
 }
 function openDeck(index=0){lastFocus=document.activeElement;renderSlide(index);deck.classList.add("is-open");deck.setAttribute("aria-hidden","false");document.body.classList.add("deck-active");deck.focus();$("#deckClose").focus();}
 function closeDeck(){deck.classList.remove("is-open");deck.setAttribute("aria-hidden","true");document.body.classList.remove("deck-active");if(lastFocus&&lastFocus.focus)lastFocus.focus();}
-$("#headerLaunch").addEventListener("click",()=>openDeck(0));
+window.fromCodeToCure=window.fromCodeToCure||{};window.fromCodeToCure.openPresentation=openDeck;
 $$(".chapter-card").forEach(card=>card.addEventListener("click",()=>openDeck(Number(card.dataset.slide))));
 $("#deckClose").addEventListener("click",closeDeck);prev.addEventListener("click",()=>renderSlide(currentSlide-1));next.addEventListener("click",()=>renderSlide(currentSlide+1));
 document.addEventListener("keydown",e=>{if(!deck.classList.contains("is-open"))return;if(e.key==="Escape"){e.preventDefault();closeDeck();}if(["ArrowRight","PageDown"].includes(e.key)){e.preventDefault();renderSlide(currentSlide+1);}if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();renderSlide(currentSlide-1);}if(e.key==="Home"){e.preventDefault();renderSlide(0);}if(e.key==="End"){e.preventDefault();renderSlide(slides.length-1);}});
