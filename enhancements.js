@@ -1,4 +1,4 @@
-(() => {
+﻿(() => {
   "use strict";
   const $ = (selector, root=document) => root.querySelector(selector);
   const $$ = (selector, root=document) => Array.from(root.querySelectorAll(selector));
@@ -208,6 +208,6 @@
     }, 2200);
   }
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {}));
+    window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js?v=4").catch(() => {}));
   }
 })();
