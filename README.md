@@ -1,4 +1,4 @@
-# From Code to Cure — Medical Evolution & AI Discovery Explorer
+﻿# From Code to Cure — Medical Evolution & AI Discovery Explorer
 
 A responsive educational website about the history of medicine, AI in healthcare, drug discovery, and a source-linked medicine-label search.
 
@@ -17,12 +17,13 @@ The website uses plain HTML, CSS and JavaScript. No paid API key, npm package or
 - Searchable disease-learning library with plain-language summaries.
 - AI in medical imaging, biological data, drug discovery and protein science.
 - AlphaFold explainer and limitations.
-- Medicine finder using the public openFDA drug-label API.
+- Medicine finder using the public openFDA drug-label API, with spelling-aware condition suggestions.
 - Five-stage interactive drug-discovery workflow.
-- Fictional molecule-ranking lab simulation with adjustable teaching weights.
-- Four-question quiz with instant feedback.
-- Five-speaker presentation run sheet and optional 11-slide presentation mode.
+- Fictional molecule-ranking lab simulation with adjustable teaching weights and a working reset control.
+- Four-question multiple-choice quiz with instant feedback, final score and retry.
 - Responsive mobile navigation and a soft ivory, sage and muted-teal visual theme.
+
+The optional Launch deck is a personal overview for the site owner; the group speaker run sheet is intentionally left out. The separate PowerPoint presentation for the five speakers is a different project.
 
 ## Install on a phone (PWA)
 
@@ -34,6 +35,8 @@ The project includes a web app manifest, app icon, service worker and browser in
 
 The medicine finder displays matching U.S. FDA product-label records. It is **not** a complete worldwide medicine directory and does not establish current availability or approval in Pakistan or any other country. Product-label records may be incomplete or duplicated. FDA documentation explains that submitted label information is not independently verified by the agency.
 
+Condition suggestions can help with common spelling mistakes and alternate wording. They are a search aid only and do not diagnose a condition.
+
 The search is educational only. It does not diagnose, recommend a medicine, calculate a dose, or replace a qualified clinician or pharmacist. Visitors are advised to seek professional medical advice before medication decisions.
 
 Source: https://open.fda.gov/apis/drug/label/
@@ -41,13 +44,6 @@ Source: https://open.fda.gov/apis/drug/label/
 ## Scientific note
 
 The molecule names and scores in the virtual bench are fictional and illustrative. They are not experimental measurements, clinical evidence, or medical advice. AI predictions do not replace laboratory validation, preclinical evaluation, clinical trials, or regulatory review.
-
-## Presentation controls
-
-- Right / Left arrow or Page Down / Page Up: next / previous slide.
-- Home / End: first / last slide.
-- Escape: close presentation mode.
-- Speaker notes appear beside each slide.
 
 ## References
 

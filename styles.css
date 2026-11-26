@@ -66,3 +66,11 @@ h1{color:#233b35}h1 .accent,h2 .accent{color:#397f70}.period{color:#a7b96f}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 .sim-lab-banner{display:flex;align-items:center;gap:10px;padding:12px 14px;margin-bottom:18px;background:#e7efe7;border:1px solid #cbd9ce}.sim-live-dot{width:8px;height:8px;border-radius:50%;background:#5b9b7a;box-shadow:0 0 0 4px rgba(91,155,122,.12)}.sim-lab-banner>div{display:grid;gap:2px;flex:1}.sim-lab-banner b{font:9px var(--mono);letter-spacing:.08em;color:#3d6d57}.sim-lab-banner small{font-size:9px;color:#748a7c}.sim-model-tag{font:8px var(--mono);color:#788d4b;border:1px solid #c1cda5;padding:5px 7px}
+
+/* Condition autocomplete for the medicine finder */
+.condition-suggestions{display:grid;gap:4px;margin-top:7px;padding:6px;background:#f8faf5;border:1px solid #c7d8cc;box-shadow:0 10px 24px rgba(42,72,55,.08);position:relative;z-index:5}
+.condition-suggestions[hidden]{display:none}
+.condition-suggestion{display:block;width:100%;padding:10px 12px;text-align:left;border:0;background:transparent;color:#36584b;font:11px var(--sans);cursor:pointer}
+.condition-suggestion:hover,.condition-suggestion.is-active{background:#e4eee5;color:#286b5b}
+.condition-suggestion:focus-visible{outline:2px solid #397f70;outline-offset:-2px}
+@media(max-width:620px){.condition-suggestions{margin-top:5px}.condition-suggestion{padding:12px}}
