@@ -1,5 +1,5 @@
 ﻿"use strict";
-const CACHE_NAME = "from-code-to-cure-v3";
+const CACHE_NAME = "from-code-to-cure-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
